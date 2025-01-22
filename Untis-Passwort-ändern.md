@@ -1,5 +1,3 @@
-# Untis Passwort ändern
-
 > Das Untis-Passwort und das IServ-Passwort sind verschieden
 
 > Wir kennen das Untis-Passwort nicht, daher müssen wir es zurücksetzen
