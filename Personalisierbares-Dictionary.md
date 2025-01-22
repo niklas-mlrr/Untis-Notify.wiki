@@ -1,5 +1,3 @@
-# Personalisierbares Dictionary
-
 > Hiermit kann man den Fachnamen ändern, welcher in der Benachrichtigung angezeigt wird
 
 > Dies ist größtenteils nur für die Oberstufe relevant, da hier oft nur der Kursname (z.B. ph1E) und nicht das tatsächliche Fach (z.B. Physik) von Untis angegeben wird
