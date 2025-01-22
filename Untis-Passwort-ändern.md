@@ -4,8 +4,7 @@
 
 > Das IServ-Passwort wird hierbei nicht verändert
 
-
----
+<br>
 Diese Anleitung ist für die Untis-Website, es müsste jedoch auch mit der App gehen:
 
 1. Von Units abmelden, sodass man sich wieder im [Anmeldebildschirm](https://niobe.webuntis.com/WebUntis/?school=gym-osterode#/basic/login) befindet
