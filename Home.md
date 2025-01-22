@@ -12,7 +12,6 @@
 # Untis Benutzernamen sehen
 
 1. Auf die Untis Login-Seite gehen:
-
 [WebUntis](https://niobe.webuntis.com/WebUntis/?school=gym-osterode#/basic/login)
 
 2. Auf "Anmelden mit IServ" klicken
