@@ -1,4 +1,4 @@
-> Das Untis-Passwort und das IServ-Passwort sind verschieden
+> Das Untis-Passwort und das IServ-Passwort sind zwei verschiedene Dinge
 
 > Wir kennen das Untis-Passwort nicht, daher müssen wir es zurücksetzen
 
