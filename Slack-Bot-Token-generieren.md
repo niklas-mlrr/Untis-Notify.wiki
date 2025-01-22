@@ -31,7 +31,7 @@
 5. Auf "Create an App" klicken
 6. Auf "From Scratch" klicken
 7. Hier "Untis Notify" eingeben
-8. Den Workspace mit dem selbst ausgesuchtem Namen anklicken
+8. Den Workspace mit dem selbst ausgewähltem Namen anklicken
 9. Auf "Create App" klicken
 10. In der linken Leiste "OAuth & Permissions" auswählen
 11. Zu "Scopes" runterscrollen und bei "Bot Token Scopes" auf "Add an OAuth Scope" klicken
