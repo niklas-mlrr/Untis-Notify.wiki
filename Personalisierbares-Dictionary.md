@@ -1,12 +1,9 @@
-```other
-Hiermit kann man den Fachnamen ändern, welcher in der Benachrichtigung angezeigt wird
-```
-```other
-Dies ist größtenteils nur für die Oberstufe relevant, da hier oft nur der Kursname (z.B. ph1E) und nicht das tatsächliche Fach (z.B. Physik) von Untis angegeben wird
-```
-```other
-Wenn hier etwas neu hinzugefügt oder entfernt wird, gibt es jeweils ein paar einmalige Benachrichtigung dazu. Die Anzahl der Benachrichtigungen hängt davon ab, wie viele Tage gerade im Voraus überprüft werden
-```
+> Hiermit kann man den Fachnamen ändern, welcher in der Benachrichtigung angezeigt wird
+
+> Dies ist größtenteils nur für die Oberstufe relevant, da hier oft nur der Kursname (z.B. ph1E) und nicht das tatsächliche Fach (z.B. Physik) von Untis angegeben wird
+
+> Wenn hier etwas neu hinzugefügt oder entfernt wird, gibt es jeweils ein paar einmalige Benachrichtigung dazu. Die Anzahl der Benachrichtigungen hängt davon ab, wie viele Tage gerade im Voraus überprüft werden
+
 
 
 ### Den Kursnamen / Fachnamen von Untis sehen
