@@ -1,0 +1,67 @@
+> Zum Senden der Benachrichtigung wird die Slack App verwendet
+
+> Die Einrichtung ist etwas komplizierter, jedoch ist dies die einzige kostenlose Möglichkeit
+
+> Für diesen Schritt braucht man "zwingend" einen Pc / Laptop. Mit nur einem Handy + iPad funktioniert die Einrichtung leider auch nicht
+
+
+## Am Handy:
+
+1. Slack App runterladen
+   - [‎IOS](https://apps.apple.com/de/app/slack/id618783545)
+   - [Android – Apps bei Google Play](https://play.google.com/store/apps/details?id=com.Slack&hl=de&pli=1)
+
+2. In der App einen neuen Account erstellen
+   1. Mit Google / Email Account erstellen
+   2. …
+   3. Auf "Workspace erstellen" klicken
+   4. Hier sich irgendeinen Namen aussuchen
+   5. Oben rechts auf "Überspringen" klicken
+   6. Hier "ausfall" eingeben
+   7. Benachrichtigungen einschalten
+
+## Am Pc / Laptop:
+
+3. [Slack anmelden](https://slack.com/signin#/signin)
+
+4. Auf die Slack API Website gehen (oben rechts auf "Your Apps" klicken oder [diese Seite](https://api.slack.com/apps) öffnen):
+
+
+
+5. Auf "Create an App" klicken
+6. Auf "From Scratch" klicken
+7. Hier "Untis Notify" eingeben
+8. Den Workspace mit dem selbst ausgesuchtem Namen anklicken
+9. Auf "Create App" klicken
+10. In der linken Leiste "OAuth & Permissions" auswählen
+11. Zu "Scopes" runterscrollen und bei "Bot Token Scopes" auf "Add an OAuth Scope" klicken
+12. "chat:write" aus der Liste auswählen
+13. Wieder hochscrollen und unter "OAuth Tokens" auf "Install to test" klicken
+14. Auf "Allow" klicken
+15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist der ::Slack Bot Token.::  Diesen auf meiner Website eingeben und speichern. Dazu am besten meine Website direkt am Pc / Laptop aufrufen.
+Durch den Slack Bot Token können Benachrichtigungen, welche auf meinem Server generiert wurden, den Weg zu deinem Handy finden. Kein anderer sollte ihn kennen.
+16. Die Seite kann nun geschlossen werden
+
+## Am Handy:
+
+Jetzt müssen jeweils eigene Channels (= Ordner / Gruppen) für die verschiedenen Ereignisse erstellt werden. Erstelle jeweils einen eigenen Channel für:
+
+- ausfall (ist bereits am Anfang erstellt worden und kann somit ausgelassen werden)
+- vertretung
+- raumänderung
+- sonstiges
+1. Slack App öffnen
+2. Channel erstellen:
+   1. Auf "Channel hinzufügen" klicken
+   2. Auf "Channel erstellen" klicken
+   3. Namen des Channels eingeben (wichtig, dass es genau so geschrieben wird wie ich es oben in der Liste habe)
+   4. Auf "Weiter" klicken
+   5. "Offen" ausgewählt lassen und auf "Erstellen" klicken
+   6. Auf "x" klicken
+   7. Nun befindest du dich im gerade erstellten Channel.
+   8. In dem Feld "Nachricht an …" folgendes eingeben (Text kopieren und einfügen; dieser Schritt ist sehr wichtig und muss für jeden Channel einzeln gemacht werden): ```/invite @untis-notify```
+   9. Absenden
+   10. Nächsten Channel aus der Liste oben erstellen
+3. Gehe zurück auf [diese Seite](https://untis-notify.de/)
+4. Melde dich wieder an und klicke "Testbenachrichtigung senden"
+
