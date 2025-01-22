@@ -1,9 +1,12 @@
-> Zum Senden der Benachrichtigung wird die Slack App verwendet
-
-> Die Einrichtung ist etwas komplizierter, jedoch ist dies die einzige kostenlose Möglichkeit
-
-> Für diesen Schritt braucht man "zwingend" einen Pc / Laptop. Mit nur einem Handy + iPad funktioniert die Einrichtung leider auch nicht
-
+```other
+Zum Senden der Benachrichtigung wird die Slack App verwendet
+```
+```other
+Die Einrichtung ist etwas komplizierter, jedoch ist dies die einzige kostenlose Möglichkeit
+```
+```other
+Für diesen Schritt braucht man "zwingend" einen Pc / Laptop. Mit nur einem Handy + iPad funktioniert die Einrichtung leider auch nicht
+```
 
 ## Am Handy:
 
