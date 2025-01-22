@@ -1,8 +1,12 @@
-> Das Untis-Passwort und das IServ-Passwort sind zwei verschiedene Dinge
-
-> Wir kennen das Untis-Passwort nicht, daher müssen wir es zurücksetzen
-
-> Das IServ-Passwort wird hierbei nicht verändert
+```other
+Das Untis-Passwort und das IServ-Passwort sind zwei verschiedene Dinge
+```
+```other
+Wir kennen das Untis-Passwort nicht, daher müssen wir es zurücksetzen
+```
+```other
+Das IServ-Passwort wird hierbei nicht verändert
+```
 
 <br>
 Diese Anleitung ist für die Untis-Website, es müsste jedoch auch mit der App gehen:
