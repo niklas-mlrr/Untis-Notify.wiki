@@ -9,7 +9,7 @@
 
 1. Slack App runterladen
    - [‎IOS](https://apps.apple.com/de/app/slack/id618783545)
-   - [Android – Apps bei Google Play](https://play.google.com/store/apps/details?id=com.Slack&hl=de&pli=1)
+   - [Android](https://play.google.com/store/apps/details?id=com.Slack&hl=de&pli=1)
 
 2. In der App einen neuen Account erstellen
    1. Mit Google / Email Account erstellen
