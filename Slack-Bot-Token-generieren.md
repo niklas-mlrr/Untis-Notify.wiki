@@ -35,7 +35,7 @@
 9. Auf "Create App" klicken
 10. In der linken Leiste "OAuth & Permissions" auswählen
 11. Zu "Scopes" runterscrollen und bei "Bot Token Scopes" auf "Add an OAuth Scope" klicken
-12. "chat:write" aus der Liste auswählen
+12. `chat:write` aus der Liste auswählen
 13. Wieder hochscrollen und unter "OAuth Tokens" auf "Install to test" klicken
 14. Auf "Allow" klicken
 15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`.  Diesen auf [meiner Website](https://untis-notify.de/) eingeben und speichern. Dazu am besten meine Website direkt am Pc / Laptop aufrufen.
