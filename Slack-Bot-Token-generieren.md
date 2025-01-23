@@ -41,7 +41,7 @@
 13. Wieder hochscrollen und unter "OAuth Tokens" auf "Install to test" klicken
 14. Auf "Allow" klicken
 15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`.  
-16. Diesen kopieren und am **Pc / Laptop** auf [untis-notify.de](https://untis-notify.de/) einfügen und speichern. 
+16. Diesen **kopieren und auf [untis-notify.de](https://untis-notify.de/) einfügen** und speichern. Dazu am besten die Website direkt am Pc aufrufen und reinkopieren. Beim Abtippen könnten sonst Fehler entstehen.
 17. Alles am Pc / Laptop kann nun geschlossen werden
 
 ## Am Handy:
