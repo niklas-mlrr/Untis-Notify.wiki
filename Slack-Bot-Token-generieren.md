@@ -1,5 +1,7 @@
 > Zum Senden der Benachrichtigung wird die Slack App verwendet
 
+> Durch den Slack Bot Token können Benachrichtigungen, welche auf meinem Server generiert wurden, den Weg zu deinem Handy finden. Kein anderer sollte ihn kennen.
+
 > Die Einrichtung ist etwas komplizierter, jedoch ist dies die einzige kostenlose Möglichkeit
 
 > Für diesen Schritt braucht man "zwingend" einen Pc / Laptop. Mit nur einem Handy + iPad funktioniert die Einrichtung leider auch nicht
@@ -38,9 +40,9 @@
 12. `chat:write` aus der Liste auswählen
 13. Wieder hochscrollen und unter "OAuth Tokens" auf "Install to test" klicken
 14. Auf "Allow" klicken
-15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`.  Diesen auf [meiner Website](https://untis-notify.de/) eingeben und speichern. Dazu am besten meine Website direkt am Pc / Laptop aufrufen.
-Durch den Slack Bot Token können Benachrichtigungen, welche auf meinem Server generiert wurden, den Weg zu deinem Handy finden. Kein anderer sollte ihn kennen.
-16. Die Seite kann nun geschlossen werden
+15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`.  
+16. Diesen kopieren und am **Pc / Laptop** auf [untis-notify.de](https://untis-notify.de/) einfügen und speichern. 
+17. Alles am Pc / Laptop kann nun geschlossen werden
 
 ## Am Handy:
 
