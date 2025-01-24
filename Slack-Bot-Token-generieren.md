@@ -1,4 +1,4 @@
-> Zum Senden der Benachrichtigung wird die Slack App verwendet
+> Zum Senden der Benachrichtigungen wird die Slack App verwendet
 
 > Durch den Slack Bot Token können Benachrichtigungen, welche auf meinem Server generiert wurden, den Weg zu deinem Handy finden. Kein anderer sollte ihn kennen.
 
