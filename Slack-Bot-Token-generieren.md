@@ -1,6 +1,6 @@
 > Zum Senden der Benachrichtigungen wird die Slack App verwendet
 
-> Durch den Slack Bot Token können Benachrichtigungen, welche auf meinem Server generiert wurden, den Weg zu deinem Handy finden. Kein anderer sollte ihn kennen.
+> Durch den Slack Bot Token können Benachrichtigungen, welche auf meinem Server generiert wurden, den Weg zu deinem Handy finden. Kein anderer sollte ihn kennen
 
 > Die Einrichtung ist etwas komplizierter, jedoch ist dies die einzige kostenlose Möglichkeit
 
@@ -40,8 +40,8 @@
 12. `chat:write` aus der Liste auswählen
 13. Wieder hochscrollen und unter "OAuth Tokens" auf "Install to test" klicken
 14. Auf "Allow" klicken
-15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`.  
-16. Diesen **kopieren und auf [untis-notify.de](https://untis-notify.de/) einfügen** und speichern. Dazu am besten die Website direkt am Pc / Laptop aufrufen und reinkopieren. Beim Abtippen könnten sonst Fehler entstehen.
+15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`
+16. Diesen **kopieren und auf [untis-notify.de](https://untis-notify.de/) einfügen** und speichern. Dazu am besten die Website direkt am Pc / Laptop aufrufen und reinkopieren. Beim Abtippen könnten sonst Fehler entstehen
 17. Alles am Pc / Laptop kann nun geschlossen werden
 
 ## Am Handy:
@@ -56,7 +56,7 @@ Jetzt müssen jeweils eigene Channels (= Ordner / Gruppen) für die verschiedene
 2. Channel erstellen:
    1. Auf "Channel hinzufügen" klicken
    2. Auf "Channel erstellen" klicken
-   3. Namen des Channels eingeben (wichtig, dass es genau so geschrieben wird wie ich es oben in der Liste habe)
+   3. Namen des Channels eingeben (wichtig, dass sie genau so geschrieben werden, wie es oben in der Liste steht)
    4. Auf "Weiter" klicken
    5. "Offen" ausgewählt lassen und auf "Erstellen" klicken
    6. Auf "x" klicken
@@ -64,6 +64,6 @@ Jetzt müssen jeweils eigene Channels (= Ordner / Gruppen) für die verschiedene
    8. In dem Feld "Nachricht an …" folgendes eingeben (Text kopieren und einfügen; dieser Schritt ist sehr wichtig und muss für jeden Channel einzeln gemacht werden): `/invite @untis-notify`
    9. Absenden
    10. Nächsten Channel aus der Liste oben erstellen
-3. Gehe zurück auf [diese Seite](https://untis-notify.de/)
+3. Gehe zurück auf [untis-notify.de](https://untis-notify.de/)
 4. Melde dich wieder an und klicke "Testbenachrichtigung senden"
 
