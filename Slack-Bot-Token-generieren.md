@@ -21,6 +21,10 @@
    5. Oben rechts auf "Überspringen" klicken
    6. Hier "ausfall" eingeben
    7. Benachrichtigungen einschalten
+3. Wenn du nun angemeldet bist, klicke rechts oben auf dein Profilbild
+4. Auf „Benachrichtigungen“ klicken
+5. Unter „Allgemeine Einstellungen“ auf „Zeitplan für Benachrichtigungen“ klicken
+6. Beginn und Ende jeweils auf 00:00 setzen
 
 ## Am Pc / Laptop:
 
