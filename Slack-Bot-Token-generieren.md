@@ -24,7 +24,7 @@
 3. Wenn du nun angemeldet bist, klicke rechts oben auf dein Profilbild
 4. Auf „Benachrichtigungen“ klicken
 5. Unter „Allgemeine Einstellungen“ auf „Zeitplan für Benachrichtigungen“ klicken
-6. Beginn und Ende jeweils auf 00:00 setzen
+6. Beginn auf 00:00 und Ende auf 23:30 setzen
 
 ## Am Pc / Laptop:
 
