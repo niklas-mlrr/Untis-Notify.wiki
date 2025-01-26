@@ -5,7 +5,6 @@
 > Wenn hier etwas neu hinzugefügt oder entfernt wird, gibt es jeweils ein paar einmalige Benachrichtigung dazu. Die Anzahl der Benachrichtigungen hängt davon ab, wie viele Tage gerade im Voraus überprüft werden
 
 
-
 ### Den Kursnamen / Fachnamen von Untis sehen
 
 1. In der Untis App oben rechts auf das Quadrat klicken
