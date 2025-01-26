@@ -4,7 +4,6 @@
 
 > Das IServ-Passwort wird hierbei nicht verändert
 
-
 <br>
 Diese Anleitung ist für die Untis-Website, es müsste jedoch auch mit der App gehen:
 
