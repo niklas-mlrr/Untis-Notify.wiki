@@ -29,9 +29,9 @@
 ## Am Pc / Laptop:
 
 3. [Slack anmelden](https://slack.com/signin#/signin)
-4. Auf "Slack auch in deinem Browser verwenden" klicken
-
-5. Die [Slack API Website](https://api.slack.com/apps) öffnen:
+4. Auf den gerade am Handy erstellten Workspace klicken
+5. Auf "Slack auch in deinem Browser verwenden" klicken
+6. Die gerade geöffnete Seite nicht weiter beachten und stattdessen die [Slack API Website](https://api.slack.com/apps) öffnen:
 
 
 
@@ -42,7 +42,7 @@
 9. Auf "Create App" klicken
 10. In der linken Leiste "OAuth & Permissions" auswählen
 11. Zu "Scopes" runterscrollen und bei "Bot Token Scopes" auf "Add an OAuth Scope" klicken
-12. `chat:write` aus der Liste auswählen
+12. `chat:write.public` aus der Liste auswählen & Bestätigen
 13. Wieder hochscrollen und unter "OAuth Tokens" auf "Install to test" klicken
 14. Auf "Allow" klicken
 15. Die lange Zeichenkette in dem Feld, welche mit "xoxb" beginnt ist dein `Slack Bot Token`
@@ -51,7 +51,7 @@
 
 ## Am Handy:
 
-Jetzt müssen jeweils eigene Channels (= Ordner / Gruppen) für die verschiedenen Ereignisse erstellt werden. Erstelle jeweils einen eigenen Channel für:
+Jetzt müssen jeweils eigene Channels (= Ordner / Gruppen) für die verschiedenen Ereignisse erstellt werden. Es müssen alle Channels erstellt werden, auch wenn man nur für bestimmtes benachrichtigt werden möchte. Erstelle jeweils einen eigenen Channel für:
 
 - ausfall (ist bereits am Anfang erstellt worden und kann somit ausgelassen werden)
 - vertretung
@@ -69,6 +69,7 @@ Jetzt müssen jeweils eigene Channels (= Ordner / Gruppen) für die verschiedene
    8. In dem Feld "Nachricht an …" folgendes eingeben (Text kopieren und einfügen; dieser Schritt ist sehr wichtig und muss für jeden Channel einzeln gemacht werden): `/invite @untis-notify`
    9. Absenden
    10. Nächsten Channel aus der Liste oben erstellen
+3. Der "ausfall"-Channel wurde ja wie erwähnt bereits am Anfang erstellt, jedoch muss dort auch einmal `/invite @untis-notify` reingeschrieben werden
 3. Gehe zurück auf [untis-notify.de](https://untis-notify.de/)
 4. Melde dich wieder an und klicke "Testbenachrichtigung senden"
 
