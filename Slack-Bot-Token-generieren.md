@@ -29,9 +29,9 @@
 ## Am Pc / Laptop:
 
 3. [Slack anmelden](https://slack.com/signin#/signin)
-4. (Auf "use Slack in your Browser" klicken)
+4. Auf "Slack auch in deinem Browser verwenden" klicken
 
-5. Auf die Slack API Website gehen (oben rechts auf "Your Apps" klicken oder [diese Seite](https://api.slack.com/apps) öffnen):
+5. Die [Slack API Website](https://api.slack.com/apps) öffnen:
 
 
 
