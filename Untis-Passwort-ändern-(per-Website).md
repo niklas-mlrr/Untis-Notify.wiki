@@ -8,6 +8,12 @@
 
    Bei mir: "niklas.mueller@iserv-trg-oha.de"
 
-1. Auf "Senden" klicken (dies hat bei mir auf dem Handy nicht funktioniert, dafür aber am Pc / Laptop)
-2. iServ öffnen, Link in der erhaltenen Email öffnen und auf "Passwort zurücksetzen" klicken
-3. Das in der Email enthaltene Passwort ist nun dein `Untis Passwort`
+6. Auf "Senden" klicken 
+7. Das in der IServ-Email enthaltene Passwort ist nun dein temporäres Untis Passwort. Leider muss das in den nächsten Schritten zwingend noch mal geändert werden
+8. Auf den Link in der Email klicken und auf "Passwort zurücksetzen" klicken
+9. Auf den angezeigten Link klicken und sich versuchen, mit dem neuen Passwort bei Untis anzumelden.
+10. Nun wird dort stehen "Ihr Passwort erfüllt nicht die Sicherheitsrichtlinien". Daher muss ein neues selbst gewähltes Passwort erstellt werden
+
+Wenn dies geklappt hat, sollte es mit dem selbst gewähltem Passwort auch auf [untis-notify.de](https://untis-notify.de/) funktionieren.
+<br>
+Durch die Passwortänderung wurde man nun auch bei der Untis-App ausgeloggt, kann sich dort aber wieder einfach einloggen
