@@ -10,3 +10,4 @@
 <br><br>
 [Anleitung um das Passwort mit der Untis-Website zurückzusetzen (etwas komplizierter)](https://github.com/niklas-mlrr/Untis-Notify/wiki/Untis-Passwort-%C3%A4ndern-(per-Website))
 
+<br><br><br><br>
