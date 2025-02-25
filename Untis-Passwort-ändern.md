@@ -6,7 +6,7 @@
 
 <br>
 
-[Anleitung, um das Passwort mit der Units-App zurückzusetzen (einfacher)](https://github.com/niklas-mlrr/Untis-Notify/wiki/Untis-Passwort-%C3%A4ndern-(per-App))
-<br>
-[Anleitung, um das Passwort mit der Untis-Website zurückzusetzen (etwas komplizierter)](https://github.com/niklas-mlrr/Untis-Notify/wiki/Untis-Passwort-%C3%A4ndern-(per-Website))
+[Anleitung um das Passwort mit der Units-App zurückzusetzen (einfacher)](https://github.com/niklas-mlrr/Untis-Notify/wiki/Untis-Passwort-%C3%A4ndern-(per-App))
+<br><br>
+[Anleitung um das Passwort mit der Untis-Website zurückzusetzen (etwas komplizierter)](https://github.com/niklas-mlrr/Untis-Notify/wiki/Untis-Passwort-%C3%A4ndern-(per-Website))
 
