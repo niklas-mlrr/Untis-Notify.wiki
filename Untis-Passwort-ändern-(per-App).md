@@ -8,3 +8,5 @@
 8. Nun wird dort stehen "Ihr Passwort erfüllt nicht die Sicherheitsrichtlinien". Daher muss ein neues selbst gewähltes Passwort erstellt werden
 
 Wenn dies geklappt hat, sollte es mit dem selbst gewähltem Passwort auch auf [untis-notify.de](https://untis-notify.de/) funktionieren.
+<br>
+Durch die Passwortänderung wurde man nun auch bei der Untis-App ausgeloggt, kann sich dort aber wieder einfach einloggen
