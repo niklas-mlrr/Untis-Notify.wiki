@@ -1,0 +1,1 @@
+Hier muss die Email-Adresse eingegeben werden, zu welcher die Benachrichtigungen kommen sollen.
