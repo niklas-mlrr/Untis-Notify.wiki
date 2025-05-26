@@ -1,4 +1,4 @@
-> Das gesamte Projekt funktioniert nur für Schüler des TRG Osterode
+> Das gesamte Projekt funktioniert normalerweise nur für Schüler des TRG Osterode. [Hier](https://github.com/niklas-mlrr/Untis-Notify/wiki/Zugriff-von-anderen-Schulen) sieht du, wie du das System auch für andere Schulen nutzen könntest.
 
 ## Per Untis App:
 1. Auf den Tab "Profil" klicken
