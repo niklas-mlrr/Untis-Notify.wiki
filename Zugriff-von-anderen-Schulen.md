@@ -1,5 +1,5 @@
 ## Es besteht die Möglichkeit, den Benachrichtigungsservice Untis Notify auch von anderen Schulen aus zu nutzen.
-### Leider ist dies jedoch nur möglich, wenn man Zugriff auf einen persönlichen Stundenplan in Untis, und nicht nur auf einen für die gesamte Klasse hat.<br><br>
+### Jedoch ist dies leider nur möglich, wenn man Zugriff auf einen persönlichen Stundenplan in Untis, und nicht nur auf einen für die gesamte Klasse hat.<br><br>
 
 
 #### Zuerst muss der Name des Untis-Servers und der Name der Schule in Kurzform herausgefunden werden:
