@@ -2,7 +2,7 @@
 ### Leider ist dies jedoch nur möglich, wenn man Zugriff auf einen persönlichen Stundenplan in Untis, und nicht nur auf einen für die gesamte Klasse hat.
 
 
-### Zuerst muss der Name des Untis-Servers und der Name der Schule in Kurzform herausgefunden werden:
+#### Zuerst muss der Name des Untis-Servers und der Name der Schule in Kurzform herausgefunden werden:
 
 Diese findet man in der URL der Untis Login-Seite der jeweiligen Schule:<br>
 Gehe dazu auf die [Untis-Seite](https://webuntis.com) und suche hier deine Schule.<br>
