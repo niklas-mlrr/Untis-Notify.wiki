@@ -1,1 +1,2 @@
 Hier muss die Email-Adresse eingegeben werden, zu welcher die Benachrichtigungen kommen sollen.
+Diese darf jedoch keine IServ-Mail-Adresse sein, da diese keine Mails von fremden Servern empfangen können.
